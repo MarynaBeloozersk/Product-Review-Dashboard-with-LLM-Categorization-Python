@@ -39,7 +39,7 @@ An interactive dashboard was built using Streamlit to explore product reviews.
 
 ### Features:
 
-- 🔍 Filter by:
+- Filter by:
   - Product type
   - Usage type
   - Rating category (Low / Medium / High)
